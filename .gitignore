@@ -1,0 +1,10 @@
+# Worldlock intermediate renders & build artifacts
+.env/
+scene_frames/
+*.mp4
+!examples/assets/*.mp4
+dist/
+build/
+*.egg-info/
+__pycache__/
+.pytest_cache/
