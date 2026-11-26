@@ -1,10 +1,18 @@
-# Worldlock intermediate renders & build artifacts
+# Editor & local environment
+.vscode/
 .env/
-scene_frames/
-*.mp4
-!examples/assets/*.mp4
+venv/
+
+# Build & packaging outputs
 dist/
 build/
 *.egg-info/
+
+# Render outputs & caches
+scene_frames/
+*.mp4
+!examples/assets/*.mp4
 __pycache__/
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
